@@ -3,8 +3,8 @@
 ```yaml
 # **// SYSTEM BOOT: WELCOME TO MY NEON GRID //**
 user: "CRYPTICTM99"
-status: "Hobbyist game development and scripting for small creators"
-location: "Somewhere inbetween, trapped in the void"
+status: "Hobbyist game development"
+location: "Somewhere in Canada"
 ```  
 ---
 
@@ -19,11 +19,12 @@ location: "Somewhere inbetween, trapped in the void"
         "Experimental Builds from the [Archive]",
         "Fishing-DX (Sm64coopdx)",
         "Fishing64 {WIP}",
-        "Link of Realms (0.3.6) - Gamelike jam #10 entry (Theme:Minecraft)"
+        "Link of Realms (0.3.8)"
         "Overlay FxDx v1.0",
         "Plumber's Quest64 (Sm64coopdx)",
         "Privacy_Search(Tor enhanced client)",
         "RPG Maker VX Ace Scripts",
+        "Spaghetti Spyro custom level work (Skateboarding coming soon)",
         "TDefense + TowerDefenseAP",
         "3D Horror experiments"
     ],
@@ -34,7 +35,7 @@ location: "Somewhere inbetween, trapped in the void"
         "SM64 mod work for small creators"
         "Narrative story building"
     ],
-    "status": "Bootstrapping more watermelons? {what's the obsession with fruits?}"
+    "status": "Bootstrapping more pears!? {what's the obsession with fruits?}"
 }
 ```
 
@@ -50,8 +51,8 @@ location: "Somewhere inbetween, trapped in the void"
 # Transmission Initialized...
 > Protocol Status: ACTIVE , INITIALIZING
 > Leaving room for growth: ACTIVE
-> System Stability: [ █ █ █ █ █ █ █ ░ ]
-> Response: "Carl seems to be stuck working on RetroAchievement sets, distracted as always"
+> System Stability: [ █ █ █ █ ░ ░ ░ ]
+> Response: "Carl seems to be stuck working on RetroAchievement sets, who the hell is Carl and who gave him access to the controller?"
 ```
 
 ---
@@ -59,13 +60,14 @@ location: "Somewhere inbetween, trapped in the void"
 ## **// [ ACCESS LOGS ] //**
 
 ```log
-01010011 01010000 01001111 01001111 01001011 01011001 00100000 01010011 01000101 01000001 01010011 01001111 01001110 00100000 01010100 01001001 01001101 01000101 00100001
+01010100 01100001 01101011 01100101 00100000 01101101 01100101 00100000 01100010 01100001 01100011 01101011 00100000 01110100 01101111 00100000 01001110 01101111 01110110 01100101 01101101 01100010 01100101 01110010 00001010 01010100 01100001 01101011 01100101 00100000 01101101 01100101 00100000 01100010 01100001 01100011 01101011 00100000 01110100 01101111 00100000 01001110 01101111 01110110 01100101 01101101 01100010 01100101 01110010
 ```
 
 ---
 
 ## **// [ ARCHIVE RETRIEVAL STATUS ] //**
-> "Bugs found within system sector, remember to proceed with caution"
+> "Some bugs may still be present, nobody knows what the hell is going on"
+> "Internal error: splines are doing their own thing again. We have no further comment."
 
 ```diff
 @@ SYSTEM HIBERNATION: [INITIATING...] @@
@@ -74,3 +76,4 @@ location: "Somewhere inbetween, trapped in the void"
 @@ CHIEF IS BUSY [DOESN'T GIVE A FUCK] @@
 @@ FINDING SOMEONE WHO DOES [REROUTING...} @@
 @@ LEAPING IN SOME RANDOM PROJECT [REROUTING...} @@
+@@ MUTUAL AGREEMENT ACKNOWLEDGED [CONNECTION SECURE...} @@

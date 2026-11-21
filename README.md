@@ -1,41 +1,41 @@
 @@ CYBERNETIC NODE: [ACCESS GRANTED] @@
 
 ```yaml
-# **// SYSTEM BOOT: WELCOME TO MY NEON GRID //**
+# **// SYSTEM BOOT: WELCOME TO MY WORK, ITS NOT PRETTY //**
 user: "CRYPTICTM99"
 status: "Hobbyist game development"
-location: "Somewhere in Canada"
+location: "Canada"
 ```  
 ---
 
-## **// [ PRIMARY FUNCTION STACK ] //**
+## **// [ PRIMARY STACK O' PROJECTS ] //**
 
 ```json
 {
     "projects": [
         "ASCII RPG + ToonScape (Batch Runescape)",
-        "Dark Souls IV: Actual Edition",
+        "Dark Souls: The Actual Edition",
         "DemonBlade RPG",
+        "Donkey Kong Country Rom hack",
         "Experimental Builds from the [Archive]",
-        "Fishing-DX (Sm64coopdx)",
+        "Fishing-DX v1.3.3 (Sm64coopdx)",
         "Fishing64 {WIP}",
-        "Link of Realms (0.3.8)"
-        "Overlay FxDx v1.0",
+        "Link of Realms (0.3.9)"
+        "Overlay FxDx v1.2",
         "Plumber's Quest64 (Sm64coopdx)",
-        "Privacy_Search(Tor enhanced client)",
         "RPG Maker VX Ace Scripts",
         "Spaghetti Spyro custom level work (Skateboarding coming soon)",
         "TDefense + TowerDefenseAP",
-        "3D Horror experiments"
+        "3D Horror game for brother (Godot)"
     ],
     "focus": [
-        "Game Dev",
-        "Mod Scripting",
-        "Learning Procedural Generation",
-        "SM64 mod work for small creators"
-        "Narrative story building"
+        "Visits",
+        "Complete the last update for Link of Realms",
+        "Finish Romack for Mom",
+        "SM64 mod work , three more projects left"
+        "DT will take care of it"
     ],
-    "status": "Bootstrapping more pears!? {what's the obsession with fruits?}"
+    "status": "Getting prepared"
 }
 ```
 
@@ -51,8 +51,8 @@ location: "Somewhere in Canada"
 # Transmission Initialized...
 > Protocol Status: ACTIVE , INITIALIZING
 > Leaving room for growth: ACTIVE
-> System Stability: [ █ █ █ █ ░ ░ ░ ]
-> Response: "Carl seems to be stuck working on RetroAchievement sets, who the hell is Carl and who gave him access to the controller?"
+> System Stability: [ █ █ ░ ░ ░ ░ ░ ]
+> Response: "Finished what we needed"
 ```
 
 ---
@@ -60,7 +60,7 @@ location: "Somewhere in Canada"
 ## **// [ ACCESS LOGS ] //**
 
 ```log
-01010100 01100001 01101011 01100101 00100000 01101101 01100101 00100000 01100010 01100001 01100011 01101011 00100000 01110100 01101111 00100000 01001110 01101111 01110110 01100101 01101101 01100010 01100101 01110010 00001010 01010100 01100001 01101011 01100101 00100000 01101101 01100101 00100000 01100010 01100001 01100011 01101011 00100000 01110100 01101111 00100000 01001110 01101111 01110110 01100101 01101101 01100010 01100101 01110010
+01101010 01110101 01101100 01111001 00100000 00110001 00111001 00111001 00111001 00100000 00101101 00100000 01100100 01100101 01100011 00100000 00110010 00110000 00110010 00110110
 ```
 
 ---

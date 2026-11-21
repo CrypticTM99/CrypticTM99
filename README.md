@@ -29,11 +29,10 @@ location: "Canada"
         "3D Horror game for brother (Godot)"
     ],
     "focus": [
-        "Visits",
-        "Complete the last update for Link of Realms",
-        "Finish Romack for Mom",
-        "SM64 mod work , three more projects left"
-        "DT will take care of it"
+        "Working on tomorrow",
+        "Complete the update for Link of Realms",
+        "Finish DKC Romhack",
+        "SM64 mod work"
     ],
     "status": "Getting prepared"
 }

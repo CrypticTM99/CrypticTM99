@@ -20,6 +20,7 @@ location: "Canada"
         "Experimental Builds from the [Archive]",
         "Fishing-DX v1.3.3 (Sm64coopdx)",
         "Fishing64 {WIP}",
+        "HOOD Mods,"
         "Link of Realms (0.3.9)"
         "Overlay FxDx v1.2",
         "Plumber's Quest64 (Sm64coopdx)",
